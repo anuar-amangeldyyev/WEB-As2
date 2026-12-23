@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/profiles
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Test User\",\r
+
+    \    \"email\": \"invalid-email\",\r
+
+    \    \"title\": \"Developer\",\r
+
+    \    \"biography\": \"Test biography\"\r
+
+    }"
+order: 5000

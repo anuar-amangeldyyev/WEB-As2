@@ -1,0 +1,7 @@
+node_modules/
+.postman
+package-lock.json
+package.json
+postman/*
+!postman/collections/
+!postman/collections/**

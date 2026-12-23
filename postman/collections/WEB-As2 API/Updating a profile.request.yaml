@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/profiles/1
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"John Smith Updated\",\r
+
+    \    \"email\": \"john.updated@example.com\",\r
+
+    \    \"title\": \"Senior Software Engineer\",\r
+
+    \    \"biography\": \"Updated professional biography.\"\r
+
+    }"
+order: 6000
